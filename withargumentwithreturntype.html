@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<body>
+    <input type="number" id="num1">NUMBER1</input>
+    <input type="number" id="num2">NUMBER2</INPUT>
+    <button onClick="calculate()">ADD</button>
+    <p id="Res"></p>
+</body>
+<script>
+    function calculate()
+    {
+        let n1=Number(document.getElementById("num1").value);
+        let n2=Number(document.getElementById("num2").value);
+        document.getElementById("Res").textContent="result"+(cal(n1,n2));
+    }
+function cal(n1,n2)
+{
+    return n1+n2;
+}
+</script>
+</html>

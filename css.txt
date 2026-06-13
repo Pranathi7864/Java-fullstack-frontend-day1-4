@@ -1,0 +1,43 @@
+style:
+color
+text-align
+font-family
+font-size
+FONT-STYLE
+background-color (in html bgcolor)
+border -----------------
+cellspacing
+cellpadding
+padding -------------------
+border-radius
+text-align
+font-weight (700-bold, 900-extra bold)
+field-sizing: content
+min-height: 50px
+ max-height: 200px
+ width: 300px
+ resize: none;
+ margin ---------------
+
+
+
+ SELECTORS IN CSS:
+ element selectors (with the element name)
+ class selectors (.)
+ id selector (#)
+ universal selector (*)
+
+FLEX IN CSS:
+display:FLEX
+div
+ justify-content: space between/space around/space-evenly
+
+
+GRID IN CSS:
+
+
+
+
+
+notes:
+nav, header, footer for our developers reference

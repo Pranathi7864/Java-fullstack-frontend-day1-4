@@ -1,0 +1,68 @@
+<html>
+    <body>
+        <label>Enter your seat number:</label>
+        <input type="number" id="s_no">
+        <label>Enter your coach (2/3)</label>
+        <input type="number" id="ac">
+        <button onClick="train()">Submit</button>
+        <p id="res"></p>
+    <script>
+        function train()
+        {
+            var s_no=Number(document.getElementById("s_no").value)
+            var c=Number(document.getElementById("ac").value)   
+        if(c===3){
+
+        if(s_no<=0 || s_no>80)
+        {
+                document.getElementById("res").textContent="INVALID SEAT NUMBER" }
+        else if((s_no)%8===1 || (s_no)%8===4)
+        {
+            document.getElementById("res").textContent="LOWER SEAT" }
+        else if((s_no)%8===2 || (s_no)%8===5)
+        {
+            document.getElementById("res").textContent="MIDDLE SEAT" }
+        else if((s_no)%8===3 || (s_no)%8===6)
+        {
+            document.getElementById("res").textContent="UPPER SEAT"   }
+    else if((s_no)%8===7)
+        {
+            document.getElementById("res").textContent="SIDE LOWER SEAT" }
+        else 
+        {
+            document.getElementById("res").textContent="SIDE UPPER SEAT" }
+    }
+
+
+    else if(c===2){
+         if(s_no<=0 || s_no>60)
+        {
+                document.getElementById("res").textContent="INVALID SEAT NUMBER"
+
+        }
+        else if((s_no)%6===1 || (s_no)%6===3)
+        {
+            document.getElementById("res").textContent="LOWER SEAT"
+        }
+        else if((s_no)%6===2 || (s_no)%6===4)
+        {
+            document.getElementById("res").textContent="UPPER SEAT"
+        }
+        else if((s_no)%6===5)
+        {
+            document.getElementById("res").textContent="SIDE LOWER SEAT"
+        }
+        else
+        {
+            document.getElementById("res").textContent="SIDE UPPER SEAT"
+        }
+
+    }
+    else{
+        document.getElementById("res").textContent="INVALID CLASS"
+    }
+            
+        }
+    </script>
+    </body>
+</html>

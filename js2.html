@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hover Comparison</title>
+    <style>
+        button {
+            padding: 20px;
+            font-size: 18px;
+            margin: 20px;
+            cursor: pointer;
+        }
+        /* This inner span creates the "inner room" */
+        span {
+            background-color: yellow;
+            padding: 5px;
+            border: 1px solid black;
+        }
+    </style>
+    <script defer>
+        let enterCount = 0;
+        let overCount = 0;
+
+        function handleMouseEnter() {
+            enterCount++;
+            document.getElementById("enter-result").innerText = enterCount;
+        }
+
+        function handleMouseOver() {
+            overCount++;
+            document.getElementById("over-result").innerText = overCount;
+        }
+    </script>
+</head>
+<body>
+
+    <!-- Test 1: onmouseenter -->
+    <button onmouseenter="handleMouseEnter()">
+        <span>HOVER ME (Inner)</span> Outer Area
+    </button>
+    <p>onmouseenter triggered: <b id="enter-result">0</b> times</p>
+
+    <hr>
+
+    <!-- Test 2: onmouseover -->
+    <button onmouseover="handleMouseOver()">
+        <span>HOVER ME (Inner)</span> Outer Area
+    </button>
+    <p>onmouseover triggered: <b id="over-result">0</b> times</p>
+
+</body>
+</html>

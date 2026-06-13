@@ -1,0 +1,30 @@
+events:
+single, double, mouse clicks
+onclick
+
+EVENT HANDLERS:
+function name()
+
+scopes:
+let- cannot be redeclared, can be reassigned,block-scope (local)
+var- redeclared,reassigned, functional-scope (global)
+const- cannot be reassigned,cannot be redeclared, blockscope (local)
+reassignmnet, redeclaration
+
+
+
+
+
+Number(), js by default takes string so convert to int
+document.getElementById
+.value , to get value
+.textContent="string"+...  (to show it on screen)
+console.log (for developers to check bugs in the inspect)
+alert
+
+AERO FUNCTION: (very imp)
+from es6
+faster
+it is like lambda function python
+
+OBJECT:

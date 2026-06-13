@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+    <body>
+        <label>Enter number 1:</label>
+        <input type="number" id="num1">
+        <BR><BR>
+            <label>Enter number 2:</label>
+        <input type="number" id="num2">
+        <BR><BR>
+        <button onClick="calculateSum()"> CLICK ME!!</button>
+        <h1 id="answer"></h1>
+<SCRIPT>
+    function calculateSum()
+    {
+        var n1=Number(document.getElementById("num1").value);
+        var n2=Number(document.getElementById("num2").value);
+        var sum=n1+n2
+        var b=0
+        while(sum|=0)
+    {
+        let a=sum%10
+        b+=a;
+        sum=(sum/10);
+    }
+    if(b%2==0)
+    {
+        document.getElementById("answer").textContent="even";
+    }
+    else{
+        document.getElementById("answer").textContent="odd";
+    }
+    }
+</SCRIPT>
+
+
+
+
+    </body>
+</html>

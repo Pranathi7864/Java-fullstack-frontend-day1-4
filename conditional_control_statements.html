@@ -1,0 +1,48 @@
+<html>
+    <head>
+        <style>
+    p {
+        padding: 10px; 
+        border: 10px solid blue;
+        color: purple; 
+         background-color:aquamarine
+        }
+        </style>
+    </head>
+    <body>
+        <button onclick="if_block()">CLICK MEE</button>
+        <p id="prints"></p>
+    </body>
+    <script>
+        function if_block()
+        {
+            let x="hi"
+            if(x>=10 && x<=50)
+        {
+            console.log("Between 10 and 50")
+            document.getElementById("prints").textContent="Between 10 and 50"
+        }
+        else if(x>50 && x<=100 )
+        {
+            console.log("Between 50 and 100")
+            document.getElementById("prints").textContent="Between 50 and 100"
+        }
+        else if(x>100)
+        {
+            console.log("Greater than 100")
+            document.getElementById("prints").textContent="Greater than 100"
+        }
+
+        else{
+            console.log("Not in the list")
+            document.getElementById("prints").textContent="Not in the list"
+        }
+        }
+    </script>
+</html>
+
+two nos, add, find and print sum of digits of the numbers is odd or even
+input: 100 2: 149
+add : 249
+sum: 15
+odd

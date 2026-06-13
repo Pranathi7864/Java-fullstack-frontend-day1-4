@@ -1,0 +1,52 @@
+package com.example.demo;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class DemoApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(DemoApplication.class, args);
+	}
+
+}
+
+CODE EXPLANATION:
+*package com.example.demo;
+This line says my java class is lived inside a package (folder) called com.example.demo
+Packages help to organise code and avoid name clashes.
+
+*import org.springframework.boot.SpringApplication;
+Here SpringApplication is the helper that starts your application or app
+
+*import org.springframework.boot.autoconfigure.SpringBootApplication;
+Here SpringBootApplication brings springboot classes you need
+
+* @ (Annotation) tells the spring boot to use it likewise
+@SpringBootApplication - This annotation is responsible for auto-configuration of everything
+
+*main 
+This ignites key that starts your backend server
+
+@Controller- creates API
+@RestController- springboot tells to spring as to consider whatever we r creating as RestAPI
+@PathVariable - Helps to reflect dynamic output
+    @GetMapping("/hello/{name}")
+    public String sayHelloToUser(@PathVariable String name) {
+        return "hello " + name;
+
+		
+NOTE:
+Spring initialiser giving us a default java app called demoApplication.java. 
+Though it looks like a normal java program when we run it SpringBoot wakes up, starts a web server and waits for our endpoints
+
+API
+soap api
+RESTAPI
+RESTFULAPI (Refer NOTE)
+https://share.google/aimode/jl7zTQiJN3yiO9pid
+
+
+
+

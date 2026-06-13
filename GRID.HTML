@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>6 Box Grid Layout</title>
+    <style>
+      
+        .grid-parent {
+            display: grid;
+            grid-template-columns: 1fr 1fr; 
+            gap: 19px;                         
+                            
+            margin: 70px 60px;                  
+            font-family: Arial;
+            BORDER: 2PX solid;    
+            padding: 20px;          
+        }
+       .child-box {
+            background-color: #3b82f6; 
+            color: white;            
+            padding: 80px 60px;         
+            text-align: center;        
+            font-size: 24px;           
+            font-weight: 700;         
+            border-radius: 8px;               
+        }
+    </style>
+</head>
+<body>
+<center>
+    <!-- The Parent Box -->
+    <div class="grid-parent">
+        
+        <!-- The 6 Child Boxes -->
+        <div class="child-box">1</div>
+        <div class="child-box">2</div>
+        <div class="child-box">3</div>
+        <div class="child-box">4</div>
+        <div class="child-box">5</div>
+        <div class="child-box">6</div>
+
+    </div>
+</center>
+</body>
+</html>
